@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supabase + Netlify Starter</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Supabase + Netlify</h1>
+    <p>Public demo storing messages in Supabase</p>
+
+    <input id="name" placeholder="Your name" />
+    <textarea id="msg" placeholder="Your message"></textarea>
+    <button onclick="saveData()">Save</button>
+
+    <ul id="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
